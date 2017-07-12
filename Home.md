@@ -6,7 +6,7 @@ En este lugar se subirán los códigos que se realicen en el semillero y a la ve
 ### Linux
 * [Familias de Linux](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Familias-de-Linux)
 * [Linux Leo](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Linux-Leo)
-* Manejo de Linux
+* [Manejo de Linux](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Manejo-de-Linux)
 
 
 ### Redes
