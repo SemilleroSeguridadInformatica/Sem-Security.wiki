@@ -24,3 +24,8 @@ Es la familia más antigüa de Linux y está basada en el sistema SLS Linux(1992
 * **Slackware:** Fue desarrollada en 1993 lo cual lo hace el sistema operativo GNU/Linux más antigüo y fue creado por Patrick Volkerding.
 * **OpenSUSE:** Desarrollado en 1994 por el proyecto OpenSuse auspiciado por SUSE Linux. La comunidad de SUSE fue la encargada de hacer su desarrollo por lo que es el primer sistema operativo completamente open source.
 * **Wifislax:** Es un sistema diseñado para la auditoría de seguridad en redes, tanto wifi como radiofrecuencias, entre otras.
+
+** Notas **
+* Aquí se comprende un pequeño grupo de familias y distribuciones de Linux.
+* La diferencia princpal entre Linux y GNU/Linux reside en que Linux hace referencia al kernel, mientras que GNU/Linux es la combinación del kernel con sistemas de escritorio, programas, entre otros.
+* Para ver más distribuciones de Linux, mirar esta [imagen](http://futurist.se/gldt/wp-content/uploads/12.10/gldt1210.png)
