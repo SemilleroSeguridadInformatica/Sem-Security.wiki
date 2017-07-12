@@ -4,9 +4,10 @@ En este lugar se subirán los códigos que se realicen en el semillero y a la ve
 
 ## Teoría
 ### Linux
-* Manejo de Linux
-* LinuxLeo
 * Familias de Linux
+* LinuxLeo
+* Manejo de Linux
+
 
 ### Redes
 * Modelo OSI
