@@ -2,5 +2,22 @@
 
 En este lugar se subirán los códigos que se realicen en el semillero y a la vez se hará su uso para la realización de la Wiki
 
-### Retos
-- [Paginas Web con Retos](https://github.com/Charlie-Mateo/Sem-Security/wiki/Retos)
+## Teoría
+### Linux
+* Manejo de Linux
+* LinuxLeo
+* Familias de Linux
+
+### Redes
+* Modelo OSI
+* VPN
+* Proxy
+* Sistemas de detección de intrusos
+* Hacking wifi
+
+### Husmeando redes
+* Nmap y Wireshark
+* OpenVAS
+
+## Práctica
+- [Paginas Web con Retos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos)
