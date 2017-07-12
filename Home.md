@@ -21,4 +21,5 @@ En este lugar se subirán los códigos que se realicen en el semillero y a la ve
 * OpenVAS
 
 ## Práctica
-- [Paginas Web con Retos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos)
+* [Paginas Web con Retos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos)
+* Retos del semillero
