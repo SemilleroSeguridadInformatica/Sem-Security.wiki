@@ -5,7 +5,7 @@ En este lugar se subirán los códigos que se realicen en el semillero y a la ve
 ## Teoría
 ### Linux
 * [Familias de Linux](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Familias-de-Linux)
-* LinuxLeo
+* [Linux Leo](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Linux-Leo)
 * Manejo de Linux
 
 
