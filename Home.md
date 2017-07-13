@@ -10,7 +10,7 @@ En este lugar se subirán los códigos que se realicen en el semillero y a la ve
 
 
 ### Redes
-* Modelo OSI
+* [Modelo OSI](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Modelo-OSI)
 * VPN
 * Proxy
 * Sistemas de detección de intrusos
