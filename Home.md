@@ -1,6 +1,6 @@
 # Bienvenidos a la Wiki del Semillero
 
-En este lugar se subirán los códigos que se realicen en el semillero y a la vez se hará su uso para la realización de la Wiki
+El siguiente espacio se brindará para dar una fácil compilación de todos los archivos, documentos, imágenes y demás material que se cree o se utilice durante las sesiones del semillero o las prácticas independientes de los miembros, siéntase como en casa y pase a tomar un tintico, Bienvenido(a).
 
 ## Teoría
 ### Linux
