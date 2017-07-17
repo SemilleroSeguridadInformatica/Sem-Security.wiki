@@ -9,7 +9,7 @@ Los paquetes enviados por este protocolo son tratados de forma independiente de 
 ![](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/Datagrama%20IPv4.PNG)
 
 ## Protocolo UDP
-El protocolo UDP se caracteriza principalmente por ser la contra parte del protocolo TCP ya que este no se centra en una conexión esto lo hace muy rápido en la trasmisión de paquetes pero poco fiable en la entrega de estos, razón por la cual es muy usado en programas que no requieran fiabilidad en la trasmisión, ejemplo (Skype, Juegos online, entre otros)
+El protocolo UDP se caracteriza principalmente por ser la contra parte del protocolo TCP ya que este no se centra en una conexión esto lo hace muy rápido en la trasmisión de paquetes pero poco fiable en la entrega de estos, razón por la cual es muy usado en programas que no requieran fiabilidad en la trasmisión, ejemplo (Skype, Juegos online, entre otros).
 
 ## Protocolo DHCP
 DHCP(Dynamic Host Configuration Protocol) es el protocolo de configuración "automática" de los datos requeridos para una conexión, datos tales como dirección IP local, mascara de red y puerta de enlace, las direcciones asignadas son marcadas como ocupadas en la lista pre-configurada y una vez liberadas son asignadas de nuevo a otro equipo.
