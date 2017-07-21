@@ -1,4 +1,4 @@
-# VPN Vs. Proxy
+# VPN VS Proxy
 
 ## VPN (Virtual Private Network)
 Las VPN son redes que interconectan, en un mismo segmento de red, muchos computadores de modo que se puedan compartir recursos (impresoras, discos duros...) e internet; esto permite que las empresas puedan compartir sus dispositivos con otras zonas, por ejemplo, una persona en Bogotá podría imprimir a cualquier parte donde la empresa este conectada por medio de la VPN.
@@ -8,5 +8,5 @@ Las VPN son redes que interconectan, en un mismo segmento de red, muchos computa
 
 ## Proxy
 Es un intermediario que procesa las peticiones de un cliente en búsqueda de recursos en otros servidores, es decir, por medio de un proxy se hacen peticiones que llegan a los servidores a "nombre" del proxy y no de la máquina que originalmente realizó la petición.
-* Reducción de trafico.
+* Reduce el trafico.
 * Mejora de velocidad.
