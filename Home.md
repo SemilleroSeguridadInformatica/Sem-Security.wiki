@@ -12,8 +12,7 @@ El siguiente espacio se brindará para dar una fácil compilación de todos los 
 ### Redes
 * [Protocolos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Protocolos)
 * [Modelo OSI](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Modelo-OSI)
-* VPN
-* Proxy
+* [VPN VS Proxy](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/VPN-VS-Proxy)
 * Sistemas de detección de intrusos
 * Hacking wifi
 
