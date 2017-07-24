@@ -6,7 +6,8 @@ Este protocolo trabaja en conjunto con el protocolo IP para dar la fiabilidad de
 ## Protocolo Internet (IP)
 Los paquetes enviados por este protocolo son tratados de forma independiente de los demás paquetes. La entrega no esta garantizada por lo que los paquetes se pueden perder, duplicar, retrasar o entregar sin un orden. Este servicio hace todo lo posible por entregar la cantidad de paquetes pedidos.
 
-![](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/Datagrama%20IPv4.PNG)
+![](https://github.com/SemilleroSeguridadInformatica/Sem-security/blob/master/imagenes%20Wiki/Datagrama%20IPv4.png)
+Sánchez, G. Arquitectura TCP/IP. Datagrama. Recuperado de https://drive.google.com/file/d/0B7LJo9q4yVw6RE5NWmhldmg2NW8/view
 
 ## Protocolo UDP
 El protocolo UDP se caracteriza principalmente por ser la contra parte del protocolo TCP ya que este no se centra en una conexión esto lo hace muy rápido en la trasmisión de paquetes pero poco fiable en la entrega de estos, razón por la cual es muy usado en programas que no requieran fiabilidad en la trasmisión como Skype, Juegos online, entre otros.
