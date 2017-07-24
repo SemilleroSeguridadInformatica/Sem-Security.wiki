@@ -13,7 +13,6 @@ El siguiente espacio se brindará para dar una fácil compilación de todos los 
 * [Protocolos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Protocolos)
 * [Modelo OSI](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Modelo-OSI)
 * [VPN VS Proxy](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/VPN-VS-Proxy)
-* Sistemas de detección de intrusos
 * Hacking wifi
 
 ### Husmeando redes
