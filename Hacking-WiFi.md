@@ -5,13 +5,15 @@ Las redes abiertas son redes que no tienen un cifrado es decir que no tiene clav
 Los métodos de protección más comunes son:
 
 ### Bloqueo de MAC
-Uno de los métodos de protección más comunes en las redes abiertas y en algunas cerradas es el bloqueo de las direcciones físicas (MAC), de este modo solo los dispositivos con las direcciones aceptadas dentro de las listas blancas de los AP, routers o diferentes dispositivos red, la forma de saltarse esta seguridad es simplemente hacer un spoofing de MAC con una de las aceptadas dentro de las listas.
+Uno de los métodos de protección más comunes en las redes abiertas y en algunas cerradas es el bloqueo de las direcciones físicas (MAC), de este modo solo los dispositivos con las direcciones aceptadas dentro de las [listas blancas](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Hacking-WiFi#conceptos) de los AP, routers o diferentes dispositivos red. 
+La forma de saltarse esta seguridad es simplemente hacer un [spoofing de MAC](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Hacking-WiFi#conceptos) con una de las aceptadas dentro de las listas.
 
 ### Contabilización de tiempo
-Otro de los métodos comunes para limitar el acceso a una red WiFi abierta es contabilizar el tiempo de conexión lo que se hace es contar el tiempo desde que se conecta el dispositivo hasta que el tiempo se acabe, una vez esto suceda se desconecta el dispositivo para así darle conexión a nuevos dispositivos, la forma de saltarse este contador es usar una conexión VPN.
+Uno de los métodos comunes para limitar el acceso a una red WiFi abierta es contabilizar el tiempo de conexión; lo que se hace es contar el tiempo desde que se conecta el dispositivo hasta que el tiempo se acabe, una vez esto suceda se desconecta el dispositivo para así darle conexión a nuevos dispositivos. 
+La forma de saltarse este contador es usar una [Conexión VPN](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/VPN-VS-Proxy).
 
 ## Redes WEP
-Las redes WEP son redes que si tienen un cifrado, el cifrado que usa es el RC4 para confidencialidad y el CRC-32 para realizar una revisión de integridad, por medio de la compuerta lógica XOR se cifran los datos tal como se ve en la siguiente imagen: ![WEP-XOR](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/imagenes%20Wiki/WEP-XOR.png)
+Las redes WEP son redes que si tienen un cifrado, el cifrado que usa es el [RC4](https://es.wikipedia.org/wiki/RC4) para confidencialidad y el [CRC-32](https://es.wikipedia.org/wiki/Verificaci%C3%B3n_de_redundancia_c%C3%ADclica) para realizar una revisión de integridad,y por medio de la compuerta lógica XOR se cifran los datos tal como se ve en la siguiente imagen: ![WEP-XOR](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/imagenes%20Wiki/WEP-XOR.png)
 _Tomado de Wikipedia_
 
 ## Redes WPA
@@ -20,3 +22,4 @@ _Tomado de Wikipedia_
 
 ## Conceptos
 * **Listas blancas:** Listas donde se almacenan las direcciones MAC de los dispositivos admitidos en la red.
+* **Spoofing de MAC:** Tomar la dirección MAC de un equipo y hacerse pasar por el.
