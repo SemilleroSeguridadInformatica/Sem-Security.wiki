@@ -1,0 +1,14 @@
+# Hacking WiFi
+
+## Redes Abiertas
+Las redes abiertas son redes que no tienen un cifrado es decir que no tiene clave, esto con la intención de dar un servicio a muchas personas en espacios abiertos y lugares específicos como oficinas o cafés.
+### Bloqueo de MAC
+Uno de los métodos de protección mas comunes en las redes abiertas y en algunas cerradas es el bloqueo de las direcciones físicas (MAC), de este modo solo los dispositivos con las direcciones aceptadas dentro de las listas blancas de los AP, routers o diferentes dispositivos red, la forma de saltarse esta seguridad es simplemente hacer un spoofing de MAC con una de las aceptadas dentro de las listas.
+### Contabilización de tiempo
+Otro de los métodos comunes para limitar el acceso a una red WiFi abierta es contabilizar el tiempo de conexión lo que se hace es contar el tiempo desde que se conecta el dispositivo hasta que el tiempo se acabe, una vez esto suceda se desconecta el dispositivo para así darle conexión a nuevos dispositivos, la forma de saltarse este contador es usar una conexión VPN.
+## Redes WEP
+Las redes WEP son redes que si tienen un cifrado, el cifrado que usa es el RC4 para confidencialidad y el CRC-32 para realizar una revisión de integridad, por medio de la compuerta lógica XOR se cifran los datos tal como se ve en la siguiente imagen: ![WEP-XOR](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/imagenes%20Wiki/WEP-XOR.png)
+_Tomado de Wikipedia_
+## Redes WPA
+
+## Redes WPA2
