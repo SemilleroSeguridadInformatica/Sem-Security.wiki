@@ -14,7 +14,7 @@ La forma de saltarse este contador es usar una [Conexión VPN](https://github.co
 
 ## Redes WEP
 Las redes WEP son redes que si tienen un cifrado, el cifrado que usa es el [RC4](https://es.wikipedia.org/wiki/RC4) para confidencialidad y el [CRC-32](https://es.wikipedia.org/wiki/Verificaci%C3%B3n_de_redundancia_c%C3%ADclica) para realizar una revisión de integridad,y por medio de la compuerta lógica XOR se cifran los datos tal como se ve en la siguiente imagen: ![WEP-XOR](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/imagenes%20Wiki/WEP-XOR.png)
-_Tomado de Wikipedia_
+
 Wired Equivalent Privacy. (2017, March 6). Recuperada de https://goo.gl/FTfVLc .
 
 ## Redes WPA
