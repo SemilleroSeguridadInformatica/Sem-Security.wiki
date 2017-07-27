@@ -1,4 +1,4 @@
-# Páginas de inteŕes
+# Páginas de interés
 
 Estás páginas comprenden tiendas online, noticias de interés y algunos tutoriales.
 
