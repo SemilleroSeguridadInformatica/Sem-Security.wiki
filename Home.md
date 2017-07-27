@@ -22,3 +22,7 @@ El siguiente espacio se brindará para dar una fácil compilación de todos los 
 ## Práctica
 * [Paginas Web con Retos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos)
 * Retos del semillero
+
+## Otros
+* [Páginas de interés](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/P%C3%A1ginas-de-inter%C3%A9s)
+* [Libros de interés](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Libros-de-inter%C3%A9s)
