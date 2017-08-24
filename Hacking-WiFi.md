@@ -39,13 +39,15 @@ Y así se obtiene la contraseña WEP
 * Ataque Café Latte: El ataque de café latte obtuvo su nombre gracias a que se demora aproximadamente lo que se demora preparar un café latte (5 minutos), la forma de este ataque varia un poco a lo que normalmente se hace, en primer lugar el atacado es en realidad un cliente y no el AP, esto trae consigo muchos beneficios, dentro de los cuales están la posibilidad de no dejar logs ni rastros muy fáciles de seguir el creador de este ataque es el investigador [Vivek Ramachandran](http://www.vivekramachandran.com/), la forma de ataque es la siguiente el atacante crea un AP con un SSID exactamente igual al de la red que se quiere ingresar y una contraseña diferente al de la red original, pese a que el atacante y la victima poseen claves de distintas, el cifrado WEP permite llegar hasta la fase de asociación del cliente al punto de acceso, el proceso de autentificación del cliente se hace a través de un "Challenge" ("reto") que no es más que la clave cifrada. El cliente responderá y el falso AP le dirá que es correcta aun cuando no lo sea, una vez tengamos eso se procede a darle una dirección IP al cliente este empezará a informar por medio de paquetes ARP su dirección y el falso AP comenzará a generar peticiones de IP para así crear suficientes paquetes con los cuales se pueda romper la seguridad de la red.
 
 Este sería el gráfico del ataque:
+
 ![Ataque de Cafe Latte](https://github.com/SemilleroSeguridadInformatica/Sem-Security/blob/master/imagenes%20Wiki/Ataque%20de%20caffe-late.jpg)
 
 ### Redes WPA y WPA2
 
-* Ataque de diccionario o fuerza bruta:
+* Ataque de diccionario o fuerza bruta: este ataque se realiza principalmente por medio del ensayo y error, esto quiere decir que por medio de un intento constante de contraseñas obtenidas por medio de un archivo se intentará conectar a la red, hasta donde se se sabe este ataque no puede ser mitigado, razón por la cual se recomienda principalmente usar contraseñas largas y con combinación de caracteres alfanuméricos y símbolos; para realizar un ataque con diccionario es necesario que se genere en primera instancia el diccionario con el que se va a realizar el ataque, para esto se pueden usar muchos métodos, pero principalmente se recomienda usar un script de python o algún otro lenguaje de programación que genere listas de posibles contraseñas, una segunda opción es usar [crunch](https://www.youtube.com/watch?v=Eg4mBpMq3FU), el principal problema de esta herramienta es generará diccionarios excesivamente grandes y gracias a que no va a diferenciar entre una posible clave y basura secuencial.
+
 * Ataque por clave WPS:
 
 ## Conceptos
-* **Listas blancas:** Listas donde se almacenan las direcciones MAC de los dispositivos admitidos en la red.
+* **Listas blancas:** Listas donde se almacenan las direcciones MAC  o IP de los dispositivos admitidos en la red.
 * **Spoofing de MAC:** Tomar la dirección MAC de un equipo y hacerse pasar por el.
