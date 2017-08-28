@@ -47,7 +47,9 @@ Este sería el gráfico del ataque:
 * Ataque de diccionario o fuerza bruta: este ataque se realiza principalmente por medio del ensayo y error, esto quiere decir que por medio de un intento constante de contraseñas obtenidas por medio de un archivo se intentará conectar a la red, hasta donde se se sabe este ataque no puede ser mitigado, razón por la cual se recomienda principalmente usar contraseñas largas y con combinación de caracteres alfanuméricos y símbolos; para realizar un ataque con diccionario es necesario que se genere en primera instancia el diccionario con el que se va a realizar el ataque, para esto se pueden usar muchos métodos, pero principalmente se recomienda usar un script de python o algún otro lenguaje de programación que genere listas de posibles contraseñas, una segunda opción es usar [crunch](https://www.youtube.com/watch?v=Eg4mBpMq3FU), el principal problema de esta herramienta es generará diccionarios excesivamente grandes y gracias a que no va a diferenciar entre una posible clave y basura secuencial.
 
 * Ataque por clave WPS:
+WPS es un estándar promovido por la [WiFi Alliance](https://es.wikipedia.org/wiki/Wi-Fi_Alliance) para crear mucho mas fácil redes WLAN, esto quiere decir que en realidad no es un mecanismo de seguridad, la vulnerabilidad de este mecanismo es la posibilidad de recuperar la el PIN WPS por lo que un ataque de fuerza bruta no tardaría mucho en realizarse, esto se da gracias a que el pin es una cadena de números del cero a 9 con una longitud máxima de 8 números, esto da un total de 10^8 posibles contraseñas, puede sonar como un numero muy grande pero en realidad son muy pocos números para un computador.
 
 ## Conceptos
 * **Listas blancas:** Listas donde se almacenan las direcciones MAC  o IP de los dispositivos admitidos en la red.
 * **Spoofing de MAC:** Tomar la dirección MAC de un equipo y hacerse pasar por el.
+* **PIN:** Contraseña numérica del protocolo WPS
