@@ -12,7 +12,7 @@ En la máquina se edita el archivo /etc/network/interfaces
 
    `netmask 255.255.255.0`
 
-   `gateway <Depende de la red>`
+   `gateway <address de la red internal de kali>`
 
 
 Adaptadores para Kali: (De dos a tres adaptadores)
