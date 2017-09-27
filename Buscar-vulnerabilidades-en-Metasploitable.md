@@ -23,14 +23,17 @@ Adaptadores para Kali: (De dos a tres adaptadores)
     -> O adaptador 2 si no tienen el anterior
 En la máquina se edita el archivo /etc/network/interfaces
 
+    `# Internal network`
+
    `auto eth0`
 
    `iface eth0 inet static`
 
-   `address <Dirección IP de preferencia>`
+   `address <gateway de metasploitable>`
 
    `netmask 255.255.255.0`
 
+    `# Host-only`
 
    `allow-hotplug eth1`
 
@@ -40,6 +43,7 @@ En la máquina se edita el archivo /etc/network/interfaces
 
    `netmask 255.255.255.0`
 
+    `# NAT`
 
    `allow-hotplug eth2`
 
