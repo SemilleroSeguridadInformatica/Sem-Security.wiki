@@ -1,0 +1,49 @@
+* 
+
+
+Adaptadores de red para Metasploitable: (Solo un adaptador)
+* **Adaptador 1:** Red interna (Internal network)
+En la máquina se edita el archivo /etc/network/interfaces
+
+   `#The primary nettwork interface`
+
+   `auto eth0`
+
+   `iface eth0 inet static`
+
+   `address <Dirección IP de preferencia>`
+
+   `netmask 255.255.255.0`
+
+   `gateway <Depende de la red>`
+
+
+Adaptadores para Kali: (De dos a tres adaptadores)
+* **Adaptador 1:** Red interna (Internal network)
+* **Adaptador 2:** Solo anfitrion (Host-only adapter)
+    Opcional si se quiere conectar por ssh a la máquina desde Linux.
+* **Adaptador 3:** NAT
+    -> O adaptador 2 si no tienen el anterior
+En la máquina se edita el archivo /etc/network/interfaces
+
+   `auto eth0`
+
+   `iface eth0 inet static`
+
+   `address <Dirección IP de preferencia>`
+
+   `netmask 255.255.255.0`
+
+
+   `allow-hotplug eth1`
+
+   `iface eth1 inet static`
+
+   `address <Dirección IP que se le pone en virtualbox>`
+
+   `netmask 255.255.255.0`
+
+
+   `allow-hotplug eth2`
+
+   `iface eth2 inet dhcp`
