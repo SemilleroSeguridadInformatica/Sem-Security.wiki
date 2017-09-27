@@ -1,3 +1,15 @@
+# Vulnerabilidades en Metasploitable
+
+## Pasos a seguir
+* Obtener información
+* Análisis vulnerabilidades.
+* Explotar las vulnerabilidades.
+* Obtener acceso.
+* Backdoor.
+* Borrar información de acceso.
+
+## Configuración de Redes
+
 Adaptadores de red para Metasploitable: (Solo un adaptador)
 * **Adaptador 1:** Red interna (Internal network)
 En la máquina se edita el archivo /etc/network/interfaces
@@ -12,7 +24,7 @@ En la máquina se edita el archivo /etc/network/interfaces
 
    `netmask 255.255.255.0`
 
-   `gateway <address de la red internal de kali>`
+   `gateway <address de la red interna de kali>`
 
 
 Adaptadores para Kali: (De dos a tres adaptadores)
@@ -48,3 +60,7 @@ En la máquina se edita el archivo /etc/network/interfaces
    `allow-hotplug eth2`
 
    `iface eth2 inet dhcp`
+
+* Reiniciar las máquinas para que se complete los cambios.
+
+Para ver si las máquinas si se conectan: # ping \<Ip de metasploitable\>
