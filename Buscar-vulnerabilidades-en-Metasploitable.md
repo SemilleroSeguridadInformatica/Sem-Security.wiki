@@ -1,6 +1,3 @@
-* 
-
-
 Adaptadores de red para Metasploitable: (Solo un adaptador)
 * **Adaptador 1:** Red interna (Internal network)
 En la máquina se edita el archivo /etc/network/interfaces
