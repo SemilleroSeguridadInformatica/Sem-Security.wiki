@@ -36,7 +36,7 @@ En la máquina se edita el archivo /etc/network/interfaces
 
    `iface eth1 inet static`
 
-   `address <Dirección IP que se le pone en virtualbox>`
+   `address <Dirección en las configuraciones de virtualbox>`
 
    `netmask 255.255.255.0`
 
