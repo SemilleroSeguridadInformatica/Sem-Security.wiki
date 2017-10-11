@@ -64,3 +64,15 @@ En la máquina se edita el archivo /etc/network/interfaces
 * Reiniciar las máquinas para que se complete los cambios.
 
 Para ver si las máquinas si se conectan: # ping \<Ip de metasploitable\>
+
+## Obtener información (Escaneo con NMAP)
+
+Buscar la documentación de NMAP para encontrar comandos que ayuden a obtener información de los puertos.
+
+## Análisis de vulnerabilidades
+
+### Manual
+
+Para cada vulnerabilidad encontrada con NMAP se puede buscar en [Exploits DB](https://www.exploit-db.com/) para encontrar cómo explotarla.
+
+### Automático
