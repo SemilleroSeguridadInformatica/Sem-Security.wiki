@@ -67,7 +67,7 @@ Para ver si las máquinas si se conectan: # ping \<Ip de metasploitable\>
 
 ## Obtener información (Escaneo con NMAP)
 
-Buscar la documentación de NMAP para encontrar comandos que ayuden a obtener información de los puertos.
+Buscar la documentación de [NMAP](https://nmap.org/man/es/) para encontrar comandos que ayuden a obtener información de los puertos.
 
 ## Análisis de vulnerabilidades
 
@@ -75,4 +75,3 @@ Buscar la documentación de NMAP para encontrar comandos que ayuden a obtener in
 
 Para cada vulnerabilidad encontrada con NMAP se puede buscar en [Exploits DB](https://www.exploit-db.com/) para encontrar cómo explotarla.
 
-### Automático
