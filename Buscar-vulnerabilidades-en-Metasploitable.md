@@ -73,5 +73,8 @@ Buscar la documentación de [NMAP](https://nmap.org/man/es/) para encontrar coma
 
 ### Manual
 
-Para cada vulnerabilidad encontrada con NMAP se puede buscar en [Exploits DB](https://www.exploit-db.com/) para encontrar cómo explotarla.
+Para cada vulnerabilidad encontrada con NMAP se puede buscar en [Exploit DB](https://www.exploit-db.com/) para encontrar cómo explotarla.
 
+### Automática
+
+Dentro de la distribución Kali Linux se encuentra una herramienta llamada OpenVAS, por medio de esta herramienta se podrán realizar los análisis automáticos de las vulnerabilidades.
