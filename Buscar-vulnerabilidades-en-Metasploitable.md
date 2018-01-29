@@ -77,4 +77,4 @@ Para cada vulnerabilidad encontrada con NMAP se puede buscar en [Exploit DB](htt
 
 ### Automática
 
-Dentro de la distribución Kali Linux se encuentra una herramienta llamada OpenVAS, por medio de esta herramienta se podrán realizar los análisis automáticos de las vulnerabilidades.
+Dentro de la distribución Kali Linux se encuentra una herramienta llamada OpenVAS (O Nessus pero es pago), por medio de esta herramienta se podrán realizar los análisis automáticos de las vulnerabilidades.
