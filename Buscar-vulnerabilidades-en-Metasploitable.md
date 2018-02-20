@@ -75,6 +75,17 @@ Buscar la documentación de [NMAP](https://nmap.org/man/es/) para encontrar coma
 
 Para cada vulnerabilidad encontrada con NMAP se puede buscar en [Exploit DB](https://www.exploit-db.com/) para encontrar cómo explotarla.
 
+     $ nmap -sV <IP> // Esto mostrará los puertos abiertos que tiene la máquina y qué servicios corren por ellos
+     $ msfconsole
+     msf > search <servicio que se encontró en nmap>
+        Aquí aparecerán todos los exploits, auxiliaries y posts.
+     msf > use <exploit>
+     msf exploit(<Dirección del exploit>) > info
+         Aparecerá la información del exploit y qué se debe declarar para que funcione el exploit.
+         Una vez se declare lo que se necesite (set RHOST, SET RPORT, etc) se puede correr el exploit.
+     msf exploit(<Dirección del exploit>) > run
+
+
 ### Automática
 
 Dentro de la distribución Kali Linux se encuentra una herramienta llamada OpenVAS (O Nessus pero es pago), por medio de esta herramienta se podrán realizar los análisis automáticos de las vulnerabilidades.
