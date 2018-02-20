@@ -13,10 +13,12 @@
     * **Husmeando redes**
         * NMAP y Wireshark
         * OpenVAS
+
 * **Práctica**
-    * **Retos**
-        * [Retos de páginas](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos)
-        * [Retos del semillero](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos-del-semillero)
+    * [Retos del semillero](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos-del-semillero)
+        * [Raspbian vulnerable](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Raspbian-vulnerable)
+        * [Vulnerabilidades en Metasploitable](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Buscar-vulnerabilidades-en-Metasploitable)
+    * [Páginas web con retos](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Retos)
 
 * **Otros**
     * [Páginas de interés](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/P%C3%A1ginas-de-inter%C3%A9s)
