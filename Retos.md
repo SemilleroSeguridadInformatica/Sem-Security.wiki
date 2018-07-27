@@ -6,6 +6,7 @@
   - [Game of Hacks](http://www.gameofhacks.com)
   - [Google Gruyere](https://google-gruyere.appspot.com)
   - [Hacking Lab](https://www.hacking-lab.com/index.html)
+  - [Hack This Site](https://www.hackthissite.org/)
   - [HackMe](https://hack.me/s)
   - [Hack The Box](https://www.hackthebox.eu/en)
   - [Hell Bound Hackers](https://www.hellboundhackers.org)
