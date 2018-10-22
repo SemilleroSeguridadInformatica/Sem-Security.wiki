@@ -31,3 +31,4 @@ El objetivo de cada nivel es hallar la vulnerabilidad para entrar a la cuenta ob
 * [Nivel 16](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Exploit-Exercises-Nebula---Level-16)
 * [Nivel 17](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Exploit-Exercises-Nebula---Level-17)
 * [Nivel 18](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Exploit-Exercises-Nebula---Level-18)
+* [Nivel 19](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Exploit-Exercises-Nebula---Level-19)
